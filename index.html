@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <link rel="stylesheet" href="./css/main-style.css" type="text/css">
+      <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="author" content="Ricardo Silva">
+      <meta name="description" content="HTML, CSS, JavaScript">
+      <meta name="keywords" content="HTML, CSS, JavaScript">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>jQuery Photo Gallery</title>
+   </head>
+
+   <body>
+      <!-- Main Container -->
+      <div class="mainContainer">
+         <!-- Header -->
+          <header>
+             <h1>Photo Gallery!</h1>
+             <button type="button">New Image ++</button>
+          </header>
+         <!-- End of Header -->
+   
+         <!-- Form -->
+          <form action="" method="get">
+            <h2>Insert a new Image</h2>
+            <input type="url" name="" id="address-new-image" placeholder="Images URL" required>
+            <input type="submit" value="Add Image">
+            <input type="reset" value="Cancel" id="reset-btn">
+          </form>
+          <!-- End of Form -->
+
+          <!-- Image List   -->
+           <ul>
+            <li>
+               <img src="./images/one-2151558753.jpg" alt="Tiger in the Forest" class="images-size">
+               <div class="divImageExternalLink">
+                  <a href="./images/one-2151558753.jpg" target="_blank" rel="noopener noreferrer" title="Tiger in the Forest">View Image Full Size</a>
+               </div>
+            </li>
+            <li>
+               <img src="./images/two-2151558756.jpg" alt="Tiger on the Mountain" class="images-size">
+               <div class="divImageExternalLink">
+               <a href="./images/two-2151558756.jpg" target="_blank"rel="noopener noreferrer" title="Tiger on the Mountain">View Image Full Size</a>
+               </div>
+            </li>
+            <li>
+               <img src="./images/three-2151558802.jpg" alt="Tiger in the City Park" class="images-size">
+               <div class="divImageExternalLink">
+               <a href="./images/three-2151558802.jpg" target="_blank" rel="noopener noreferrer" title="Tiger in the City Park">View Image Full Size</a>
+               </div>
+            </li>
+            <li>
+               <img src="./images/four-2151558805.jpg" alt="Tiger in the City at Night" class="images-size">
+               <div class="divImageExternalLink">
+               <a href="./images/four-2151558805.jpg" target="_blank" rel="noopener noreferrer" title="Tiger in the City at Night">View Image Full Size</a>
+               </div>
+            </li>
+           </ul>
+          <!-- End of Image List   -->
+   
+         <!-- Footer -->
+         <footer>
+            &copy;Created by Ricardo Silva.&trade; All Right Reseverd.&reg; 
+         </footer>
+         <!-- End of Footer -->
+      </div>
+      <!-- End of Main Container -->
+       <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+      <script src="./js/main-script.js"></script>
+   </body>
+</html>
